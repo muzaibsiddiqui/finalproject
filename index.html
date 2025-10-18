@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Final Project</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="header-center">
+      <img class="logo" src="https://cdn-icons-png.flaticon.com/128/11209/11209431.png" alt="Logo">
+      <h1>Sweet Creations</h1>
+      <p class="tagline">Baked with love & a sprinkle of magic1</p>
+    </div>
+
+    <div class="nav-icons">
+      <div class="favourite">
+        <img src="https://cdn-icons-png.flaticon.com/128/833/833472.png" alt="Favorite Icon">
+        <span class="fav-count">0</span>
+      </div>
+      <div class="cart">
+        <img src="https://cdn-icons-png.flaticon.com/128/891/891462.png" alt="Cart Icon">
+        <span class="cart-count">0</span>
+      </div>
+      <div class="search-box">
+        <input type="text" placeholder="Search desserts..." />
+        <button><img src="https://cdn-icons-png.flaticon.com/128/149/149852.png" alt="Search"></button>
+      </div>
+      <div class="profile">
+        <a href="#profile">
+          <img src="https://cdn-icons-png.flaticon.com/128/456/456212.png" alt="Profile Icon">
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div id="Modal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+
+      <div class="form-container" id="loginForm">
+        <h2>Welcome Back!</h2>
+        <input type="text" id="loginEmail" placeholder="Email">
+        <input type="password" id="loginPassword" placeholder="Password">
+        <button id="loginBtn">Login</button>
+        <p>Don’t have an account? <span class="switch-form" id="toSignup">Sign Up</span></p>
+      </div>
+
+      <div class="form-container hidden" id="signupForm">
+        <h2>Create Account</h2>
+        <input type="text" id="signupName" placeholder="Full Name">
+        <input type="email" id="signupEmail" placeholder="Email">
+        <input type="password" id="signupPassword" placeholder="Password">
+        <button id="signupBtn">Sign Up</button>
+        <p>Already have an account? <span class="switch-form" id="toLogin">Login</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="home">
+    <div class="overlay"></div>
+    <div class="bgimage"></div>
+    <div class="content">
+      <h2>Welcome to Sweet Creations!</h2>
+      <p>Bringing the Sweetest Delights in Town, Fresh from Our Oven to You</p>
+      <button id="shopBtn">Explore Menu</button>
+    </div>
+  </div>
+
+  <div id="menu" class="menu">
+    <h2>Our Menu</h2>
+
+    <div class="tabs">
+      <div class="tab active">All</div>
+      <div class="tab"><img class="logo" src="https://cdn-icons-png.flaticon.com/128/9324/9324754.png"> Cakes</div>
+      <div class="tab"><img class="logo" src="https://cdn-icons-png.flaticon.com/128/174/174394.png"> Cupcakes</div>
+      <div class="tab"><img class="logo" src="https://cdn-icons-png.flaticon.com/128/5100/5100808.png"> Cookies</div>
+      <div class="tab"><img class="logo" src="https://cdn-icons-png.flaticon.com/128/5410/5410682.png"> Muffins</div>
+      <div class="tab"><img class="logo" src="https://cdn-icons-png.flaticon.com/128/4060/4060943.png"> Brownies</div>
+    </div>
+
+    <div class="products">
+      <!-- Cakes -->
+      <div class="card" data-category="cakes">
+        <img src="https://emsfoodiefix.com/wp-content/uploads/2024/09/DSC07680.jpg" alt="Cake">
+        <h3>Chocolate Fudge Cake</h3>
+        <p>A rich, moist chocolate sponge layered with creamy fudge frosting — every bite melts in your mouth!</p>
+        <p><strong>Price:</strong> PKR 2,000</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="cakes">
+        <img src="https://thescranline.com/wp-content/uploads/2023/06/RED-VELVET-CAKE-23-S-01.jpg" alt="Cake">
+        <h3>Red Velvet Cake</h3>
+        <p>Soft red layers paired with smooth cream cheese frosting — elegant, romantic, and deliciously velvety.</p>
+        <p><strong>Price:</strong> PKR 2,500</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="cakes">
+        <img src="https://thescranline.com/wp-content/uploads/2025/02/VANILLA-CAKE-25-S-01.jpg" alt="Cake">
+        <h3>Vanilla Bliss Cake</h3>
+        <p>Light vanilla sponge topped with whipped cream and white chocolate shavings — mouth watering!</p>
+        <p><strong>Price:</strong> PKR 1800</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="cakes">
+        <img src="https://drivemehungry.com/wp-content/uploads/2022/07/strawberry-cheesecake-11.jpg" alt="Cake">
+        <h3>Strawberry Cheesecake</h3>
+        <p>A creamy, smooth cheesecake on a buttery graham cracker crust topped with fresh strawberries.</p>
+        <p><strong>Price:</strong> PKR 1150</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="cakes">
+        <img src="https://thescranline.com/wp-content/uploads/2022/12/FERRERO-ROCHER-CAKE-S-01.jpg" alt="Cake">
+        <h3>Ferrero Rocher Cake</h3>
+        <p>Crunchy hazelnut layers filled with chocolate cream — inspired by your favorite golden chocolate treat!</p>
+        <p><strong>Price:</strong>PKR 3500</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="cakes">
+        <img src="https://www.tasteofhome.com/wp-content/uploads/2018/01/Mocha-Cake_EXPS_FT22_33916_ST_08_12_1.jpg"
+          alt="Cake">
+        <h3>Coffee Mocha Cake</h3>
+        <p>Rich espresso flavor blended with chocolate layers — perfect for coffee lovers craving a kick of sweetness.
+        </p>
+        <p><strong>Price:</strong> PKR 2700</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="cakes">
+        <img
+          src="https://cdn-efohi.nitrocdn.com/nzhjCTbLRQsVpZZpEWBzEjrDSwxMfKMK/assets/images/optimized/rev-ce7d050/yummycake.in/wp-content/uploads/2022/06/tangy-pineapple-cake.jpg"
+          alt="Cake">
+        <h3>PineApple Cake</h3>
+        <p>A soft vanilla sponge layered with whipped cream and juicy pineapple chunks — light, sweet, and refreshing!
+        </p>
+        <p><strong>Price:</strong> PKR 950</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="cakes">
+        <img
+          src="https://www.supergoldenbakes.com/wordpress/wp-content/uploads/2023/05/Mary_Berry_Salted_Caramel_Cake-1.jpg"
+          alt="Cake">
+        <h3>Caramel Crunch Cake</h3>
+        <p>Fluffy vanilla base topped with gooey caramel drizzle and crunchy praline bits — indulgent and golden</p>
+        <p><strong>Price:</strong> PKR 2850</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="cakes">
+        <img
+          src="https://cdn.apartmenttherapy.info/image/upload/f_jpg,q_auto:eco,c_fill,g_auto,w_1500,ar_1:1/k%2FPhoto%2FRecipes%2F2024-09-black-forest-cake%2Fblack-forest-cake-389"
+          alt="Cake">
+        <h3>Black Forest Fantasy</h3>
+        <p>Layers of chocolate sponge, whipped cream, and cherries — a timeless bakery favorite from Germany with love.
+        </p>
+        <p><strong>Price:</strong> PKR 3200</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+      <!-- Cupcakes -->
+      <div class="card" data-category="cupcakes">
+        <img src="https://bonnibakery.com/wp-content/uploads/2024/03/Chocolate-Cupcakes_52-1.jpg"
+          alt="Chocolate Cupcake">
+        <h3>Chocolate Cupcake</h3>
+        <p>Rich and moist chocolate base topped with smooth chocolate frosting.</p>
+        <p>Set of 6</p>
+        <p><strong>Price:</strong> PKR 1300</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="cupcakes">
+        <img src="https://www.rainbownourishments.com/wp-content/uploads/2023/02/vegan-red-velvet-cupcakes-1.jpg"
+          alt="Red Velvet Cupcake">
+        <h3>Red Velvet Cupcake</h3>
+        <p>Soft red velvet sponge with classic cream cheese frosting.</p>
+        <p>Set of 6</p>
+        <p><strong>Price:</strong> PKR 1450</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="cupcakes">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3_hPKQDRLBVueCXzonxaLccZSHG6RumswDA&s"
+          alt="Vanilla Sprinkle Cupcake">
+        <h3>Vanilla Sprinkle Cupcake</h3>
+        <p>Classic vanilla flavor with creamy frosting and colorful sprinkles.</p>
+        <p>Set of 6</p>
+        <p><strong>Price:</strong> PKR 1200</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="cupcakes">
+        <img src="https://preppykitchen.com/wp-content/uploads/2022/07/Strawberry-Cupcakes-Feature.jpg"
+          alt="Strawberry Cupcake">
+        <h3>Strawberry Cupcake</h3>
+        <p>Light strawberry sponge with whipped strawberry cream topping.</p>
+        <p>Set of 6</p>
+        <p><strong>Price:</strong> PKR 1350</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="cupcakes">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNNuhTX6_O46IK970SKmiuufyLDzjls0HNxkMa7VRCpcTGvKdEn3f73lHTOBENt4Qscg0&usqp=CAU"
+          alt="Oreo Cupcake">
+        <h3>Oreo Cupcake</h3>
+        <p>Chocolate sponge with cookies-and-cream frosting and Oreo crumble.</p>
+        <p>Set of 6</p>
+        <p><strong>Price:</strong> PKR 1500</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="cupcakes">
+        <img src="https://www.janespatisserie.com/wp-content/uploads/2019/01/IMG_3586-scaled.jpg" alt="Lemon Cupcake">
+        <h3>Lemon Zest Cupcake</h3>
+        <p>Fluffy lemon sponge topped with tangy, refreshing citrus frosting.</p>
+        <p>Set of 6</p>
+        <p><strong>Price:</strong> PKR 1250</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <!-- Cookies -->
+      <div class="card" data-category="cookies">
+        <img src="https://familycookierecipes.com/wp-content/uploads/2022/12/Best-Chocolate-Chip-Cookies-19.jpg"
+          alt="Chocolate Chip Cookies">
+        <h3>Chocolate Chip Cookies</h3>
+        <p>Classic golden-brown cookies loaded with gooey chocolate chips.</p>
+        <p>Pack of 8</p>
+        <p><strong>Price:</strong> PKR 950</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="cookies">
+        <img
+          src="https://buttermilkbysam.com/wp-content/uploads/2022/09/bakery-style-double-chocolate-chip-cookies-2.jpg"
+          alt="Double Chocolate Cookies">
+        <h3>Double Chocolate Cookies</h3>
+        <p>Rich chocolate cookies filled with chunks of dark and milk chocolate.</p>
+        <p>Pack of 8</p>
+        <p><strong>Price:</strong> PKR 1050</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="cookies">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmGZ1vOItiaUQrFlWLtpEGknQcaHWGsQHFTw&s"
+          alt="Oatmeal Raisin Cookies">
+        <h3>Oatmeal Raisin Cookies</h3>
+        <p>Soft and chewy cookies made with oats, raisins, and a touch of cinnamon.</p>
+        <p>Pack of 8</p>
+        <p><strong>Price:</strong> PKR 900</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="cookies">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnAoI_PhtRjwSE5yBxhBmnkRoVrz9s6CN_pg&s"
+          alt="Peanut Butter Cookies">
+        <h3>Peanut Butter Cookies</h3>
+        <p>Crunchy on the outside and soft inside, packed with creamy peanut butter flavor.</p>
+        <p>Pack of 8</p>
+        <p><strong>Price:</strong> PKR 1000</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="cookies">
+        <img src="https://www.abakingjourney.com/wp-content/uploads/2018/04/Almond-Cookies-Feature-1-480x270.jpg"
+          alt="Almond Cookies">
+        <h3>Almond Cookies</h3>
+        <p>Buttery cookies with almond flakes and a delicate crunch in every bite.</p>
+        <p>Pack of 8</p>
+        <p><strong>Price:</strong> PKR 1100</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="cookies">
+        <img src="https://bakingamoment.com/wp-content/uploads/2023/12/IMG_0082-red-velvet-chocolate-chip-cookies.jpg"
+          alt="Red Velvet Cookies">
+        <h3>Red Velvet Cookies</h3>
+        <p>Soft red velvet cookies with creamy white chocolate chips baked to perfection.</p>
+        <p>Pack of 8</p>
+        <p><strong>Price:</strong> PKR 1000</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="cookies">
+        <img
+          src="https://www.lifeloveandsugar.com/wp-content/uploads/2023/03/White-Chocolate-Macadamia-Nut-Cookies1E.jpg"
+          alt="White Chocolate Macadamia Cookies">
+        <h3>White Chocolate Macadamia Cookies</h3>
+        <p>Crunchy on the outside, soft inside, with creamy white chocolate and roasted macadamia nuts.</p>
+        <p>Pack of 8</p>
+        <p><strong>Price:</strong> PKR 1100</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="cookies">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ8JHmXbist7VSyQ-pA2LkmBxisE4tkuqVfw&s"
+          alt="Funfetti Cookies">
+        <h3>Funfetti Cookies</h3>
+        <p>Colorful, chewy sugar cookies loaded with rainbow sprinkles — a perfect party treat!</p>
+        <p>Pack of 8</p>
+        <p><strong>Price:</strong> PKR 900</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <!-- Muffins -->
+      <div class="card" data-category="muffins">
+        <img src="https://www.rainbownourishments.com/wp-content/uploads/2022/03/vegan-blueberry-muffins-1-1.jpg"
+          alt="Blueberry Muffins">
+        <h3>Blueberry Muffins</h3>
+        <p>Soft and fluffy muffins filled with juicy blueberries and a hint of lemon zest.</p>
+        <p>Pack of 4</p>
+        <p><strong>Price:</strong> PKR 950</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="muffins">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGYGg4SEsSsjaaycxneX2nbtYsJ3mvxIVu4Q&s"
+          alt="Chocolate Chip Muffins">
+        <h3>Chocolate Chip Muffins</h3>
+        <p>Deliciously moist muffins loaded with gooey chocolate chips in every bite.</p>
+        <p>Pack of 4</p>
+        <p><strong>Price:</strong> PKR 900</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="muffins">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV1kk8UYM-gJJadnFPpx2kG_cdGiCXanCFJU3AHaIrCSkEJaBM0OX5uFrD-F-JtqRW-cY&usqp=CAU"
+          alt="Banana Muffins">
+        <h3>Banana Nut Muffins</h3>
+        <p>Moist and flavorful muffins made with ripe bananas and a touch of vanilla.</p>
+        <p>Pack of 4</p>
+        <p><strong>Price:</strong> PKR 850</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="muffins">
+        <img src="https://stirtastesmile.com/wp-content/uploads/2024/01/lemon-curd-muffins-13.jpg" alt="Lemon Muffins">
+        <h3>Lemon Curd Muffins</h3>
+        <p>Light and zesty muffins with a sweet-curd lemon filling inside.</p>
+        <p>Pack of 4</p>
+        <p><strong>Price:</strong> PKR 880</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="muffins">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKZNSfeskqYKdL3q_RylPkkjnoZoqeHcYCAw&s"
+          alt="Red Velvet Muffins">
+        <h3>Red Velvet Muffins</h3>
+        <p>Soft red velvet muffins with a creamy white chocolate center.</p>
+        <p>Pack of 4</p>
+        <p><strong>Price:</strong> PKR 1000</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+      <!-- Brownies -->
+      <div class="card" data-category="brownies">
+        <img src="https://images.immediate.co.uk/production/volatile/sites/30/2020/10/Gooey-Brownies-5627e49.jpg"
+          alt="Classic Chocolate Brownies">
+        <h3>Classic Chocolate Brownies</h3>
+        <p>Rich, fudgy, and perfectly chocolatey — a timeless favorite for every brownie lover.</p>
+        <p>Pack of 8</p>
+        <p><strong>Price:</strong> PKR 1050</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="brownies">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgMx5-HKcUe4EQGtXBTI6A3sdVqd2DSrbUlQ&s"
+          alt="Walnut Fudge Brownies">
+        <h3>Walnut Fudge Brownies</h3>
+        <p>Thick and gooey brownies with crunchy walnut pieces for an irresistible texture.</p>
+        <p>Pack of 4</p>
+        <p><strong>Price:</strong> PKR 1000</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="brownies">
+        <img src="https://butternutbakeryblog.com/wp-content/uploads/2022/02/salted-caramel-brownies-stacked.jpg"
+          alt="Salted Caramel Brownies">
+        <h3>Salted Caramel Brownies</h3>
+        <p>Decadent chocolate brownies with a swirl of gooey salted caramel on top.</p>
+        <p>Pack of 4</p>
+        <p><strong>Price:</strong> PKR 1050</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="brownies">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLnSXoAPek_8XjDkV-iVlhj0Y6s6kR3A52Ag&s"
+          alt="Nutella Brownies">
+        <h3>Nutella Brownies</h3>
+        <p>Super fudgy brownies made with a swirl of creamy Nutella for extra indulgence.</p>
+        <p>Pack of 4</p>
+        <p><strong>Price:</strong> PKR 1100</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="brownies">
+        <img src="https://emmaduckworthbakes.com/wp-content/uploads/2023/05/Biscoff-Brownies-Recipe.jpg"
+          alt="Biscoff Brownies">
+        <h3>Biscoff Brownies</h3>
+        <p>Fudgy brownies with swirls of creamy Biscoff spread and crunchy cookie topping.</p>
+        <p>Pack of 4</p>
+        <p><strong>Price:</strong> PKR 1150</p>
+        <div class="card-actions">
+          <button class="fav-btn"><i class="fa-solid fa-heart"></i></button>
+          <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-category="all">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi0QjI63-iokYHDPNuUgYoXmRHg18agJ-MsQHuFKTDbxWto-6KkzwXH3e5rquEhs4LOkg&usqp=CAU"
+          alt="">
+        <h3>✨ More Sweet Creations Coming Soon ✨</h3>
+        <br>
+        <p>More Sweet Creations Coming Soon..... Stay Tuned!!!</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="aboutus">
+    <h2>About Us</h2>
+    <p>At <strong>Sweet Creations</strong>, sweetness isn’t just a flavor — it’s a feeling, a memory, a moment that
+      lingers long after the last bite. What began as a small passion for baking has grown into a dream kitchen filled
+      with love, laughter, and the irresistible aroma of freshly baked delights. We believe that every dessert tells a
+      story, and ours is written with sugar, butter, and an endless love for creating happiness through taste.
+      <br>
+      <br>
+      Every morning, our ovens awaken with purpose — to craft perfection in every cake, cupcake, cookie, and brownie
+      that leaves our door. From classic favorites to modern creations, we pour our hearts into every layer, swirl,
+      and crumble. Each dessert is hand-crafted with precision, using the finest ingredients, ensuring every treat is
+      not only visually beautiful but irresistibly delicious.
+      <br>
+      <br>
+      Our philosophy is simple — to make every day sweeter. Whether it’s a cozy moment shared with family, a birthday
+      celebration, or a gift to someone special, we’re here to make it unforgettable. We believe desserts have the
+      power to bring people closer, to make smiles wider and hearts warmer.
+      <br>
+      <br>
+      At Sweet Creations, we bake with love, design with passion, and serve with joy. Our bakers are artists who turn
+      flour into emotion, sugar into smiles, and chocolate into comfort. Each pastry, each cookie, each cupcake is
+      more than a dessert — it’s a piece of art, made to make you feel special.
+      <br>
+      <br>
+      We are more than just a bakery — we are a place where sweet dreams are made real. Where every bite whispers of
+      care, creativity, and the belief that life’s sweetest moments deserve to be celebrated. Because at Sweet
+      Creations, we don’t just make desserts — we create happiness, one bite at a time. 💗
+    </p>
+  </div>
+
+  <div class="reviews">
+    <h2>Take a Look On What Our Customers Say</h2>
+
+    <div class="review-slider">
+      <div class="review-card">
+        <p>“Absolutely love their cupcakes! So soft, creamy, and beautiful. Sweet Creations is my go-to for every
+          celebration!”</p>
+        <h4>- Babar Azam</h4>
+      </div>
+      <div class="review-card">
+        <p>“The chocolate fudge cake was heavenly! Fresh, moist, and rich in flavor. Totally worth it!”</p>
+        <h4>- Sajal Ali</h4>
+      </div>
+      <div class="review-card">
+        <p>“I’ve never had cookies this good before. They taste homemade, warm, and full of love!”</p>
+        <h4>- Hamza Mustafa</h4>
+      </div>
+      <div class="review-card">
+        <p>“Such an aesthetic bakery! Every product looks so pretty and tastes even better.”</p>
+        <h4>- Mahnoor Sheikh</h4>
+      </div>
+      <div class="review-card">
+        <p>“I ordered the Red Velvet cupcakes and oh my goodness! They were soft, creamy, and just perfect.”</p>
+        <h4>- Sana Safinaz</h4>
+      </div>
+      <div class="review-card">
+        <p>“The brownies literally melt in your mouth! One of the best I’ve ever had.”</p>
+        <h4>- Bilal Abbas</h4>
+      </div>
+      <div class="review-card">
+        <p>“Ordered a custom cake for my daughter’s birthday — it looked gorgeous and tasted amazing. Thank you Sweet
+          Creations!”</p>
+        <h4>- hania Amir</h4>
+      </div>
+      <div class="review-card">
+        <p>“Their muffins are a must-try! So fluffy and full of flavor. The blueberry one is my favorite.”</p>
+        <h4>-M. Danish</h4>
+      </div>
+      <div class="review-card">
+        <p>“Excellent customer service and top-notch desserts. Every order is a delightful experience.”</p>
+        <h4>- Sara Falak</h4>
+      </div>
+      <div class="review-card">
+        <p>“From cookies to cakes — everything here is pure perfection. Highly recommend Sweet Creations!”</p>
+        <h4>- Zainab Abbas</h4>
+      </div>
+    </div>
+
+    <div class="feedback-box">
+      <h3>Share Your Sweet Experience 🍰</h3>
+      <textarea id="userReview" placeholder="Write your feedback here..."></textarea>
+      <button id="submitReview">Submit Review</button>
+    </div>
+  </div>
+
+  <div class="contact">
+    <div class="container">
+      <div class="contact-header">
+        <img src="https://cdn-icons-png.flaticon.com/128/11209/11209431.png" alt="logo" class="contact-logo">
+        <h1 class="Brand">Sweet Creations</h1>
+        <h2>Contact Us 💌</h2>
+        <p>We’d love to hear from you! Whether you’re craving something sweet or planning your next celebration, reach
+          out to us anytime.</p>
+      </div>
+      <div class="contact-info">
+        <div class="info-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <p><strong>Address:</strong> 123 Sweet Street, Karachi, Pakistan</p>
+        </div>
+        <div class="info-item">
+          <i class="fa-solid fa-envelope"></i>
+          <p><strong>Email:</strong> sweetcreations@gmail.com</p>
+        </div>
+        <div class="info-item">
+          <i class="fa-solid fa-phone"></i>
+          <p><strong>Phone:</strong> +92 312 4567890</p>
+        </div>
+
+        <div class="social-icons">
+          <a href="#"><i class="fa-brands fa-square-whatsapp"></i></a>
+          <a href="#"><i class="fa-brands fa-square-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <h3>Thankyou For Visting Our Website</h3>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
